@@ -191,6 +191,14 @@ static int init() {
         pagertab_addr = KERNEL_ADDRESS_DATA_BASE + 0xE03910;
         break;
 
+    case 0x1400:
+    case 0x1410:
+    case 0x1420:
+    case 0x1422:
+    case 0x1423:
+        pagertab_addr = KERNEL_ADDRESS_DATA_BASE + 0xE13E00;
+        break;
+
     default:
         return ENOSYS;
     }
